@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28T15:52:41Z",
-  "total": 10,
+  "updated_at": "2026-11-29T15:55:00Z",
+  "total": 9,
   "venues": {
     "maus-habitos": {
       "name": "Maus Hábitos",
@@ -29,21 +29,6 @@
     }
   },
   "events": [
-    {
-      "id": "261128-maquina-culona",
-      "title": "Máquina Culona",
-      "subtitle": "Música urbana e avant-pop espanhola",
-      "venue_id": "maus-habitos",
-      "venue": "Maus Hábitos",
-      "venue_capacity": 150,
-      "date": "2026-11-28",
-      "time": "23:59",
-      "price": "6€",
-      "ticket_url": "",
-      "type": "",
-      "url": "https://www.agenda-porto.pt/en/evento/261128-maquina-culona/",
-      "intimate": true
-    },
     {
       "id": "city-of-the-sun",
       "title": "City of the Sun",
