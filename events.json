@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T19:47:57Z",
-  "total": 21,
+  "updated_at": "2026-12-02T03:44:24Z",
+  "total": 20,
   "venues": {
     "maus-habitos": {
       "name": "Maus Hábitos",
@@ -29,21 +29,6 @@
     }
   },
   "events": [
-    {
-      "id": "261201-porta-jazz-apresenta-afonso-boucinha-frederica-vieira-campos",
-      "title": "Porta Jazz apresenta: Afonso Boucinha + Frederica Vieira Campos",
-      "subtitle": "Jazz à Mesa",
-      "venue_id": "maus-habitos",
-      "venue": "Maus Hábitos",
-      "venue_capacity": 150,
-      "date": "2026-12-01",
-      "time": "21:00",
-      "price": "",
-      "ticket_url": "",
-      "type": "",
-      "url": "https://www.agenda-porto.pt/en/evento/261201-porta-jazz-apresenta-afonso-boucinha-frederica-vieira-campos/",
-      "intimate": true
-    },
     {
       "id": "city-of-the-sun",
       "title": "City of the Sun",
