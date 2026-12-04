@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T08:24:00Z",
-  "total": 26,
+  "updated_at": "2026-12-04T15:28:44Z",
+  "total": 27,
   "venues": {
     "maus-habitos": {
       "name": "Maus Hábitos",
@@ -29,21 +29,6 @@
     }
   },
   "events": [
-    {
-      "id": "261203-maes-solteiras",
-      "title": "Mães Solteiras",
-      "subtitle": "apresentam o disco Puxa-Vida",
-      "venue_id": "maus-habitos",
-      "venue": "Maus Hábitos",
-      "venue_capacity": 150,
-      "date": "2026-12-03",
-      "time": "22:00",
-      "price": "10€",
-      "ticket_url": "",
-      "type": "",
-      "url": "https://www.agenda-porto.pt/en/evento/261203-maes-solteiras/",
-      "intimate": true
-    },
     {
       "id": "261204-fogo-fogo",
       "title": "Fogo Fogo",
@@ -90,6 +75,21 @@
       "intimate": true
     },
     {
+      "id": "rca-bruno-de-seda",
+      "title": "Bruno de Seda",
+      "subtitle": "apresenta novo disco V por B",
+      "venue_id": "rca",
+      "venue": "RCA — Radioclube Agramonte",
+      "venue_capacity": 200,
+      "date": "2026-12-05",
+      "time": "22:00",
+      "price": "10€ (pré-venda: 8€)",
+      "ticket_url": "",
+      "type": "",
+      "url": "https://www.agenda-porto.pt/en/evento/rca-bruno-de-seda/",
+      "intimate": true
+    },
+    {
       "id": "261205-purple-hazin",
       "title": "Purple Hazin",
       "subtitle": "by Monster Jinx",
@@ -122,7 +122,7 @@
     {
       "id": "torquoise-daniel-catarino",
       "title": "Torquoise + Daniel Catarino",
-      "subtitle": "Não se Passa Nada às Segundas:",
+      "subtitle": "Não se Passa Nada às Segundas",
       "venue_id": "rca",
       "venue": "RCA — Radioclube Agramonte",
       "venue_capacity": 200,
@@ -207,6 +207,21 @@
       "ticket_url": "",
       "type": "",
       "url": "https://www.agenda-porto.pt/en/evento/261211-dr-love-the-matchmaker-party/",
+      "intimate": true
+    },
+    {
+      "id": "rca-bardino-brian-blaker",
+      "title": "Bardino + Brian Blaker",
+      "subtitle": "Concerto duplo",
+      "venue_id": "rca",
+      "venue": "RCA — Radioclube Agramonte",
+      "venue_capacity": 200,
+      "date": "2026-12-12",
+      "time": "22:00",
+      "price": "",
+      "ticket_url": "",
+      "type": "",
+      "url": "https://www.agenda-porto.pt/en/evento/rca-bardino-brian-blaker/",
       "intimate": true
     },
     {
