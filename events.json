@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T15:59:19Z",
-  "total": 24,
+  "updated_at": "2026-12-06T16:00:22Z",
+  "total": 22,
   "venues": {
     "maus-habitos": {
       "name": "Maus Hábitos",
@@ -29,36 +29,6 @@
     }
   },
   "events": [
-    {
-      "id": "rca-bruno-de-seda",
-      "title": "Bruno de Seda",
-      "subtitle": "apresenta novo disco V por B",
-      "venue_id": "rca",
-      "venue": "RCA — Radioclube Agramonte",
-      "venue_capacity": 200,
-      "date": "2026-12-05",
-      "time": "22:00",
-      "price": "10€ (pré-venda: 8€)",
-      "ticket_url": "",
-      "type": "",
-      "url": "https://www.agenda-porto.pt/en/evento/rca-bruno-de-seda/",
-      "intimate": true
-    },
-    {
-      "id": "261205-purple-hazin",
-      "title": "Purple Hazin",
-      "subtitle": "by Monster Jinx",
-      "venue_id": "maus-habitos",
-      "venue": "Maus Hábitos",
-      "venue_capacity": 150,
-      "date": "2026-12-05",
-      "time": "23:59",
-      "price": "8€",
-      "ticket_url": "",
-      "type": "",
-      "url": "https://www.agenda-porto.pt/en/evento/261205-purple-hazin/",
-      "intimate": true
-    },
     {
       "id": "hc-nuki",
       "title": "Nuki",
