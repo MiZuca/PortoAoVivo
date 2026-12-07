@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T16:00:22Z",
-  "total": 22,
+  "updated_at": "2026-12-07T20:20:33Z",
+  "total": 21,
   "venues": {
     "maus-habitos": {
       "name": "Maus Hábitos",
@@ -29,21 +29,6 @@
     }
   },
   "events": [
-    {
-      "id": "hc-nuki",
-      "title": "Nuki",
-      "subtitle": "Metal pós-apocalíptico, nu-alternativo, emo, grunge e gaze",
-      "venue_id": "hard-club",
-      "venue": "Hard Club",
-      "venue_capacity": 200,
-      "date": "2026-12-06",
-      "time": "20:00",
-      "price": "20–30€",
-      "ticket_url": "",
-      "type": "",
-      "url": "https://www.agenda-porto.pt/en/evento/hc-nuki/",
-      "intimate": true
-    },
     {
       "id": "torquoise-daniel-catarino",
       "title": "Torquoise + Daniel Catarino",
