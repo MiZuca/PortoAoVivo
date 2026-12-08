@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T20:20:33Z",
-  "total": 21,
+  "updated_at": "2026-12-08T19:10:31Z",
+  "total": 20,
   "venues": {
     "maus-habitos": {
       "name": "Maus Hábitos",
@@ -29,21 +29,6 @@
     }
   },
   "events": [
-    {
-      "id": "torquoise-daniel-catarino",
-      "title": "Torquoise + Daniel Catarino",
-      "subtitle": "Não se Passa Nada às Segundas",
-      "venue_id": "rca",
-      "venue": "RCA — Radioclube Agramonte",
-      "venue_capacity": 200,
-      "date": "2026-12-07",
-      "time": "21:30",
-      "price": "9€ (pré-venda: 7€)",
-      "ticket_url": "",
-      "type": "",
-      "url": "https://www.agenda-porto.pt/en/evento/torquoise-daniel-catarino/",
-      "intimate": true
-    },
     {
       "id": "261208-porta-jazz-apresenta-joana-raquel-hugo-ferreira",
       "title": "Porta Jazz apresenta: Joana Raquel + Hugo Ferreira",
