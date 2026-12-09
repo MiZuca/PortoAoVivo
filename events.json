@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T19:10:31Z",
+  "updated_at": "2026-12-09T21:52:49Z",
   "total": 20,
   "venues": {
     "maus-habitos": {
@@ -29,21 +29,6 @@
     }
   },
   "events": [
-    {
-      "id": "261208-porta-jazz-apresenta-joana-raquel-hugo-ferreira",
-      "title": "Porta Jazz apresenta: Joana Raquel + Hugo Ferreira",
-      "subtitle": "Jazz à Mesa",
-      "venue_id": "maus-habitos",
-      "venue": "Maus Hábitos",
-      "venue_capacity": 150,
-      "date": "2026-12-08",
-      "time": "21:00",
-      "price": "",
-      "ticket_url": "",
-      "type": "",
-      "url": "https://www.agenda-porto.pt/en/evento/261208-porta-jazz-apresenta-joana-raquel-hugo-ferreira/",
-      "intimate": true
-    },
     {
       "id": "261210-rival-clubs-rachel-bangs",
       "title": "Rival Clubs + Rachel Bangs",
@@ -272,7 +257,7 @@
     {
       "id": "261226-electromania",
       "title": "ElectroMania",
-      "subtitle": "Festa",
+      "subtitle": "com Élfica, Thormentor e Nosfë ",
       "venue_id": "maus-habitos",
       "venue": "Maus Hábitos",
       "venue_capacity": 150,
@@ -312,6 +297,21 @@
       "ticket_url": "",
       "type": "",
       "url": "https://www.agenda-porto.pt/en/evento/261231-reveillon/",
+      "intimate": true
+    },
+    {
+      "id": "hard-club-udo",
+      "title": "U.D.O",
+      "subtitle": "Banda de heavy metal alemã apresenta a Triple Anniversary Tour 2027",
+      "venue_id": "hard-club",
+      "venue": "Hard Club",
+      "venue_capacity": 200,
+      "date": "2027-01-29",
+      "time": "20:00",
+      "price": "45€",
+      "ticket_url": "",
+      "type": "",
+      "url": "https://www.agenda-porto.pt/en/evento/hard-club-udo/",
       "intimate": true
     },
     {
