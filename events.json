@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T23:38:35Z",
-  "total": 20,
+  "updated_at": "2026-12-11T23:59:23Z",
+  "total": 19,
   "venues": {
     "maus-habitos": {
       "name": "Maus Hábitos",
@@ -29,21 +29,6 @@
     }
   },
   "events": [
-    {
-      "id": "261210-rival-clubs-rachel-bangs",
-      "title": "Rival Clubs + Rachel Bangs",
-      "subtitle": "Concerto duplo",
-      "venue_id": "maus-habitos",
-      "venue": "Maus Hábitos",
-      "venue_capacity": 150,
-      "date": "2026-12-10",
-      "time": "22:00",
-      "price": "10€",
-      "ticket_url": "",
-      "type": "",
-      "url": "https://www.agenda-porto.pt/en/evento/261210-rival-clubs-rachel-bangs/",
-      "intimate": true
-    },
     {
       "id": "farewell-transmission-a-celebration-of-jason-molina",
       "title": "Farewell Transmission: A Celebration of Jason Molina",
