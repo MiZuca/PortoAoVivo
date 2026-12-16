@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T02:56:45Z",
-  "total": 14,
+  "updated_at": "2026-12-16T02:42:14Z",
+  "total": 16,
   "venues": {
     "maus-habitos": {
       "name": "Maus Hábitos",
@@ -29,21 +29,6 @@
     }
   },
   "events": [
-    {
-      "id": "261215-porta-jazz-apresenta-ana-luisa-marques-ines-lapa",
-      "title": "Porta Jazz apresenta: Ana Luísa Marques + Inês Lapa",
-      "subtitle": "Jazz à Mesa",
-      "venue_id": "maus-habitos",
-      "venue": "Maus Hábitos",
-      "venue_capacity": 150,
-      "date": "2026-12-15",
-      "time": "21:00",
-      "price": "",
-      "ticket_url": "",
-      "type": "",
-      "url": "https://www.agenda-porto.pt/en/evento/261215-porta-jazz-apresenta-ana-luisa-marques-ines-lapa/",
-      "intimate": true
-    },
     {
       "id": "261217-batiskaf-clube-acaso",
       "title": "Batiskaf + Clube Acaso",
@@ -120,6 +105,21 @@
       "intimate": true
     },
     {
+      "id": "rca-marquise-reforma-agraria",
+      "title": "Marquise + Reforma Agrária",
+      "subtitle": "Concerto duplo",
+      "venue_id": "rca",
+      "venue": "RCA — Radioclube Agramonte",
+      "venue_capacity": 200,
+      "date": "2026-12-20",
+      "time": "19:00",
+      "price": "8€",
+      "ticket_url": "",
+      "type": "",
+      "url": "https://www.agenda-porto.pt/en/evento/rca-marquise-reforma-agraria/",
+      "intimate": true
+    },
+    {
       "id": "261222-porta-jazz-apresenta-eduardo-dias-pedro-sequeira",
       "title": "Porta Jazz apresenta:  Eduardo Dias + Pedro Sequeira",
       "subtitle": "Jazz à Mesa",
@@ -150,6 +150,21 @@
       "intimate": true
     },
     {
+      "id": "rca-5o-aniversario-estudio-cedofeita",
+      "title": "Traz os Monstros + Luís Contrário",
+      "subtitle": "5.º aniversário do Estúdio Cedofeita",
+      "venue_id": "rca",
+      "venue": "RCA — Radioclube Agramonte",
+      "venue_capacity": 200,
+      "date": "2026-12-26",
+      "time": "22:00",
+      "price": "8€",
+      "ticket_url": "",
+      "type": "",
+      "url": "https://www.agenda-porto.pt/en/evento/rca-5o-aniversario-estudio-cedofeita/",
+      "intimate": true
+    },
+    {
       "id": "261226-electromania",
       "title": "ElectroMania",
       "subtitle": "com Élfica, Thormentor e Nosfë ",
@@ -177,6 +192,21 @@
       "ticket_url": "",
       "type": "",
       "url": "https://www.agenda-porto.pt/en/evento/261229-porta-jazz-apresenta-jose-vale-ines-malheiro/",
+      "intimate": true
+    },
+    {
+      "id": "rca-rave-alhao",
+      "title": "Baleia Baleia Baleia + Parque Império + Beatriz Bronze",
+      "subtitle": "Rave Alhão",
+      "venue_id": "rca",
+      "venue": "RCA — Radioclube Agramonte",
+      "venue_capacity": 200,
+      "date": "2026-12-31",
+      "time": "22:00",
+      "price": "20€",
+      "ticket_url": "",
+      "type": "",
+      "url": "https://www.agenda-porto.pt/en/evento/rca-rave-alhao/",
       "intimate": true
     },
     {
