@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T13:52:43Z",
-  "total": 16,
+  "updated_at": "2026-12-18T13:29:14Z",
+  "total": 14,
   "venues": {
     "maus-habitos": {
       "name": "Maus Hábitos",
@@ -29,36 +29,6 @@
     }
   },
   "events": [
-    {
-      "id": "261217-batiskaf-clube-acaso",
-      "title": "Batiskaf + Clube Acaso",
-      "subtitle": "Concerto duplo",
-      "venue_id": "maus-habitos",
-      "venue": "Maus Hábitos",
-      "venue_capacity": 150,
-      "date": "2026-12-17",
-      "time": "22:00",
-      "price": "8€",
-      "ticket_url": "",
-      "type": "",
-      "url": "https://www.agenda-porto.pt/en/evento/261217-batiskaf-clube-acaso/",
-      "intimate": true
-    },
-    {
-      "id": "rca-unsafe-space-garden-frederica-campos",
-      "title": "Unsafe Space Garden + Frederica Campos",
-      "subtitle": "Concerto duplo",
-      "venue_id": "rca",
-      "venue": "RCA — Radioclube Agramonte",
-      "venue_capacity": 200,
-      "date": "2026-12-17",
-      "time": "22:00",
-      "price": "10€",
-      "ticket_url": "",
-      "type": "",
-      "url": "https://www.agenda-porto.pt/en/evento/rca-unsafe-space-garden-frederica-campos/",
-      "intimate": true
-    },
     {
       "id": "rca-cat-soup-coletivo-obsoleto",
       "title": "Cat Soup",
