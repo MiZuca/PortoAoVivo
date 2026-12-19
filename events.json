@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T13:29:14Z",
-  "total": 14,
+  "updated_at": "2026-12-19T12:51:23Z",
+  "total": 12,
   "venues": {
     "maus-habitos": {
       "name": "Maus Hábitos",
@@ -29,36 +29,6 @@
     }
   },
   "events": [
-    {
-      "id": "rca-cat-soup-coletivo-obsoleto",
-      "title": "Cat Soup",
-      "subtitle": "com a participação especial do Coletivo Obsoleto",
-      "venue_id": "rca",
-      "venue": "RCA — Radioclube Agramonte",
-      "venue_capacity": 200,
-      "date": "2026-12-18",
-      "time": "22:00",
-      "price": "12€ (pré-venda: 10€)",
-      "ticket_url": "",
-      "type": "",
-      "url": "https://www.agenda-porto.pt/en/evento/rca-cat-soup-coletivo-obsoleto/",
-      "intimate": true
-    },
-    {
-      "id": "261218-club-mosh",
-      "title": "Club Mosh",
-      "subtitle": "Rock, metal, rage e eletrónica ",
-      "venue_id": "maus-habitos",
-      "venue": "Maus Hábitos",
-      "venue_capacity": 150,
-      "date": "2026-12-18",
-      "time": "23:59",
-      "price": "6€",
-      "ticket_url": "",
-      "type": "",
-      "url": "https://www.agenda-porto.pt/en/evento/261218-club-mosh/",
-      "intimate": true
-    },
     {
       "id": "261219-batidao-baile-funk",
       "title": "Batidão Baile Funk",
