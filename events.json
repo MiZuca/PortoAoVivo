@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T14:28:56Z",
-  "total": 10,
+  "updated_at": "2026-12-24T14:29:41Z",
+  "total": 9,
   "venues": {
     "maus-habitos": {
       "name": "Maus Hábitos",
@@ -29,21 +29,6 @@
     }
   },
   "events": [
-    {
-      "id": "261223-fado",
-      "title": "Fado com Miguel Bandeirinha",
-      "subtitle": "Serão mensal",
-      "venue_id": "maus-habitos",
-      "venue": "Maus Hábitos",
-      "venue_capacity": 150,
-      "date": "2026-12-23",
-      "time": "21:00",
-      "price": "10€",
-      "ticket_url": "",
-      "type": "",
-      "url": "https://www.agenda-porto.pt/en/evento/261223-fado/",
-      "intimate": true
-    },
     {
       "id": "rca-5o-aniversario-estudio-cedofeita",
       "title": "Traz os Monstros + Luís Contrário",
